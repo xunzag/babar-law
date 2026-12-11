@@ -93,7 +93,7 @@ const jsonLd = {
         { "@type": "ContactPoint", contactType: "customer service", telephone: "+923002723976", areaServed: "PK", availableLanguage: ["English", "Urdu", "Sindhi"] },
         { "@type": "ContactPoint", contactType: "customer service", telephone: "+19145577765", areaServed: ["US", "CA"], availableLanguage: "English" },
       ],
-      areaServed: ["Pakistan", "United States", "United Kingdom", "Canada", "Cyprus", "Greece", "Portugal", "United Arab Emirates", "European Union"],
+      areaServed: ["Pakistan", "United States", "United Kingdom", "Canada", "Cyprus", "Greece", "Portugal", "United Arab Emirates", "Turkey", "European Union"],
       knowsAbout: practicePages.map((p) => p.title),
       knowsLanguage: ["en", "ur", "sd"],
       priceRange: "$$",

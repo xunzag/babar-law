@@ -13,7 +13,7 @@ import { breadcrumbLd, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Our Lawyers: Advocates of the High Court, Karachi",
   description:
-    "Meet the chambers of Babar Law Associates: partners, Advocates of the High Court, advocates and court staff at Al-Ayesha Chambers, Saddar, Karachi.",
+    "Meet the chambers of Babar Law Associates: partners including Advocates of the Supreme Court, Advocates of the High Court, advocates and court staff at Al-Ayesha Chambers, Saddar, Karachi.",
   path: "/associates",
 });
 
@@ -35,7 +35,7 @@ function GroupHead({ label, blurb, count }: { label: string; blurb: string; coun
 }
 
 export default function AssociatesPage() {
-  const partner = associates.find((a) => a.group === "partners")!;
+  const partnerMembers = associates.filter((a) => a.group === "partners");
   const [partners, ...rest] = teamGroups;
 
   return (
@@ -46,7 +46,7 @@ export default function AssociatesPage() {
       <div className="bg-paper text-ink">
         {/* Partners */}
         <section className={`${wrap} py-[clamp(64px,9vw,120px)] grid grid-cols-1 lg:grid-cols-[300px_minmax(0,1fr)] gap-x-[clamp(32px,5vw,80px)] gap-y-10`}>
-          <GroupHead label={partners.label} blurb={partners.blurb} count={2} />
+          <GroupHead label={partners.label} blurb={partners.blurb} count={partnerMembers.length + 1} />
           <Stagger className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
             <StaggerItem>
               <article id="principal" className="group scroll-mt-28 h-full flex flex-col">
@@ -73,9 +73,11 @@ export default function AssociatesPage() {
                 </div>
               </article>
             </StaggerItem>
-            <StaggerItem>
-              <MemberCard member={partner} anchor={anchorOf(partner.name)} sizes="(max-width: 640px) 100vw, 35vw" />
-            </StaggerItem>
+            {partnerMembers.map((m) => (
+              <StaggerItem key={m.name}>
+                <MemberCard member={m} anchor={anchorOf(m.name)} sizes="(max-width: 640px) 100vw, 35vw" />
+              </StaggerItem>
+            ))}
           </Stagger>
         </section>
 
