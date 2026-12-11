@@ -39,6 +39,14 @@ export const destinations = [
     routes: ["Schengen and national visas", "Study in the EU", "Golden Visa: Greece, Cyprus, Portugal"],
     note: "With partners in Athens, Cyprus and Portugal",
   },
+  {
+    key: "turkey",
+    country: "Turkey",
+    image: "/assets/destinations/turkey.jpg",
+    alt: "The Istanbul skyline and the Bosphorus at sunset",
+    routes: ["Citizenship by investment (property)", "Residence permits", "Business and investor visas"],
+    note: "With a partner company in Turkey",
+  },
 ] as const;
 
 const wrap = "max-w-[1400px] mx-auto px-[clamp(16px,4vw,40px)]";
@@ -64,7 +72,7 @@ export default function Destinations({ tone = "dark", linkToPractice = true }: {
             )
           }
         />
-        <Stagger className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5" stagger={0.08}>
+        <Stagger className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-5" stagger={0.08}>
           {destinations.map((d) => (
             <StaggerItem key={d.key}>
               <Link
@@ -76,7 +84,7 @@ export default function Destinations({ tone = "dark", linkToPractice = true }: {
                   src={d.image}
                   alt={d.alt}
                   fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 20vw"
                   className="object-cover transition-transform duration-[1.4s] ease-out-expo group-hover:scale-[1.06]"
                 />
                 <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,9,13,0.15)_0%,rgba(7,9,13,0)_30%,rgba(7,9,13,0.55)_60%,rgba(7,9,13,0.92)_100%)]" />
