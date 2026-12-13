@@ -5,7 +5,7 @@ import AssociatesHero from "@/components/heroes/AssociatesHero";
 import MemberCard from "@/components/MemberCard";
 import ArrowLink from "@/components/ArrowLink";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
-import { associates, principal, teamGroups } from "@/lib/content";
+import { associatedCounsel, associates, principal, teamGroups } from "@/lib/content";
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, pageMeta } from "@/lib/site";
@@ -100,7 +100,30 @@ export default function AssociatesPage() {
         })}
       </div>
 
+      {/* Associated counsel: their own practices, so kept apart from the chambers above */}
       <section className="bg-paper-2 text-ink border-t border-ink/10">
+        <div className={`${wrap} py-[clamp(56px,7vw,96px)] grid grid-cols-1 lg:grid-cols-[300px_minmax(0,1fr)] gap-x-[clamp(32px,5vw,80px)] gap-y-10`}>
+          <Reveal className="lg:sticky lg:top-28 self-start">
+            <div className="eyebrow text-gold-deep! mb-4">Working with the chambers</div>
+            <h2 className="m-0 font-display font-medium text-[clamp(28px,3.2vw,40px)] leading-[1.05] mb-4">Associated counsel</h2>
+            <p className="m-0 text-ink/60 text-[15px] leading-relaxed max-w-[320px]">
+              Advocates with their own practices who work with Mr. Babar on particular matters.
+            </p>
+          </Reveal>
+          <Stagger className="grid grid-cols-2 xl:grid-cols-4 gap-x-3 gap-y-8 sm:gap-x-5">
+            {associatedCounsel.map((c, i) => (
+              <StaggerItem key={c.name}>
+                <MemberCard
+                  member={{ name: c.name, designation: c.practice ? `${c.designation} · ${c.practice}` : c.designation, photo: c.photo, group: "partners" }}
+                  anchor={`counsel-${i + 1}`}
+                />
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
+      </section>
+
+      <section className="bg-paper text-ink border-t border-ink/10">
         <Reveal className={`${wrap} py-[clamp(56px,8vw,96px)] grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] gap-8 items-center`}>
           <p className="m-0 font-display font-medium text-[clamp(24px,3vw,38px)] leading-[1.15] tracking-[-0.03em] max-w-[820px]">
             Have a matter before the courts of Pakistan? Send a short summary and the chambers will respond.

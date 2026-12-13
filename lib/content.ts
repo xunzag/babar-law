@@ -75,8 +75,6 @@ export const principal = {
 };
 
 export const associates: Member[] = [
-  { name: "Muhammad Habib Qureshi", designation: "Advocate Supreme Court", role: "Associate Partner", group: "partners" },
-  { name: "Waqarullah Korejo", designation: "Advocate Supreme Court", role: "Associate Partner", group: "partners" },
   { name: "Shahmeer Ali Babar", designation: "Advocate High Court", role: "Associate Partner", group: "partners", photo: "/assets/team/shahmeer-ali-babar.jpg" },
   { name: "Ghulam Ali Sabayo", designation: "Advocate High Court", role: "Associate", group: "high-court", photo: "/assets/team/ghulam-ali-sabayo.jpg" },
   { name: "Kamran Khan", designation: "Advocate High Court", group: "high-court", photo: "/assets/team/kamran-khan.jpg" },
@@ -89,6 +87,13 @@ export const associates: Member[] = [
   { name: "Shahzad Ali", designation: "Court Clerk", group: "staff" },
   { name: "Shahmeer Jamali", designation: "Court Clerk", group: "staff" },
 ];
+
+// Associated counsel: advocates with their own practices who work with the
+// chambers on particular matters. Shown apart from the firm's own members.
+export const associatedCounsel = [
+  { name: "Muhammad Habib Qureshi", designation: "Advocate Supreme Court", practice: "MHQ Law Firm, Peshawar", photo: "/assets/counsel/muhammad-habib-qureshi.jpg" },
+  { name: "Waqarullah Korejo", designation: "Advocate Supreme Court", photo: "/assets/counsel/waqarullah-korejo.jpg" },
+] as { name: string; designation: string; practice?: string; photo: string }[];
 
 export const initials = (name: string) =>
   name
@@ -335,6 +340,45 @@ export const matterTypes = [
 ];
 
 export type GalleryPhoto = { src: string; w: number; h: number; alt: string };
+
+// Events: albums shown at the top of the gallery, newest first. Each has its
+// own page at /gallery/<slug>. The older photographs below are left as they are.
+export type GalleryEvent = {
+  slug: string;
+  title: string;
+  short: string; // for cards and the page heading
+  place: string;
+  date: string; // ISO date the event began
+  when: string; // display date
+  role: string;
+  summary: string;
+  cover?: number; // photo used for the link preview (default: the first)
+  photos: GalleryPhoto[];
+};
+
+const ev = (slug: string, n: number) => `/assets/gallery/events/${slug}/${n}.jpg`;
+
+export const galleryEvents: GalleryEvent[] = [
+  {
+    slug: "pakistan-international-disputes-week-2026",
+    title: "Pakistan International Disputes Week 2026",
+    short: "PIDW26",
+    place: "Islamabad Marriott Hotel, Islamabad",
+    date: "2026-12-12",
+    when: "December 2026",
+    role: "Attended",
+    cover: 1,
+    summary:
+      "Ghulam Shabbir Babar attended Pakistan International Disputes Week 2026 (PIDW26), held under the theme \"Islamabad as Seat\" and bringing together judges, arbitrators, in-house counsel and international practitioners on arbitration, mediation and the prevention of disputes.",
+    photos: [
+      { src: ev("pidw-2026", 1), w: 1280, h: 963, alt: "Ghulam Shabbir Babar with fellow delegates at Pakistan International Disputes Week 2026, Islamabad" },
+      { src: ev("pidw-2026", 2), w: 960, h: 1280, alt: "Ghulam Shabbir Babar on the PIDW26 stage, Islamabad Marriott Hotel" },
+      { src: ev("pidw-2026", 3), w: 1280, h: 960, alt: "Ghulam Shabbir Babar in the audience at Pakistan International Disputes Week 2026" },
+    ],
+  },
+];
+
+export const galleryEventBySlug = (slug: string) => galleryEvents.find((e) => e.slug === slug);
 
 const g = (n: number) => `/assets/gallery/photo-${String(n).padStart(2, "0")}.jpg`;
 const P = "Ghulam Shabbir Babar";
