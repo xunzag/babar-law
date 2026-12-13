@@ -75,8 +75,6 @@ export const principal = {
 };
 
 export const associates: Member[] = [
-  { name: "Muhammad Habib Qureshi", designation: "Advocate Supreme Court", role: "Associate Partner", group: "partners" },
-  { name: "Waqarullah Korejo", designation: "Advocate Supreme Court", role: "Associate Partner", group: "partners" },
   { name: "Shahmeer Ali Babar", designation: "Advocate High Court", role: "Associate Partner", group: "partners", photo: "/assets/team/shahmeer-ali-babar.jpg" },
   { name: "Ghulam Ali Sabayo", designation: "Advocate High Court", role: "Associate", group: "high-court", photo: "/assets/team/ghulam-ali-sabayo.jpg" },
   { name: "Kamran Khan", designation: "Advocate High Court", group: "high-court", photo: "/assets/team/kamran-khan.jpg" },
@@ -89,6 +87,13 @@ export const associates: Member[] = [
   { name: "Shahzad Ali", designation: "Court Clerk", group: "staff" },
   { name: "Shahmeer Jamali", designation: "Court Clerk", group: "staff" },
 ];
+
+// Associated counsel: advocates with their own practices who work with the
+// chambers on particular matters. Shown apart from the firm's own members.
+export const associatedCounsel = [
+  { name: "Muhammad Habib Qureshi", designation: "Advocate Supreme Court", practice: "MHQ Law Firm, Peshawar", photo: "/assets/counsel/muhammad-habib-qureshi.jpg" },
+  { name: "Waqarullah Korejo", designation: "Advocate Supreme Court", photo: "/assets/counsel/waqarullah-korejo.jpg" },
+] as { name: string; designation: string; practice?: string; photo: string }[];
 
 export const initials = (name: string) =>
   name

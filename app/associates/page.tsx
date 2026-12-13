@@ -5,7 +5,7 @@ import AssociatesHero from "@/components/heroes/AssociatesHero";
 import MemberCard from "@/components/MemberCard";
 import ArrowLink from "@/components/ArrowLink";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
-import { associates, principal, teamGroups } from "@/lib/content";
+import { associatedCounsel, associates, principal, teamGroups } from "@/lib/content";
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, pageMeta } from "@/lib/site";
@@ -100,7 +100,36 @@ export default function AssociatesPage() {
         })}
       </div>
 
+      {/* Associated counsel: their own practices, so kept apart from the chambers above */}
       <section className="bg-paper-2 text-ink border-t border-ink/10">
+        <div className={`${wrap} py-[clamp(56px,7vw,96px)] grid grid-cols-1 lg:grid-cols-[300px_minmax(0,1fr)] gap-x-[clamp(32px,5vw,80px)] gap-y-10`}>
+          <Reveal className="self-start">
+            <div className="eyebrow text-gold-deep! mb-4">Working with the chambers</div>
+            <h2 className="m-0 font-display font-medium text-[clamp(26px,2.8vw,34px)] leading-[1.08] mb-4">Associated counsel</h2>
+            <p className="m-0 text-ink/60 text-[15px] leading-relaxed max-w-[320px]">
+              Advocates with their own practices who work with Mr. Babar on particular matters.
+            </p>
+          </Reveal>
+          <Stagger className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-[860px]">
+            {associatedCounsel.map((c) => (
+              <StaggerItem key={c.name}>
+                <div className="flex items-center gap-5 bg-white/55 border border-ink/10 p-4 h-full">
+                  <div className="relative w-[96px] sm:w-[108px] aspect-[4/5] shrink-0 overflow-hidden bg-ink-3">
+                    <Image src={c.photo} alt={`${c.name}, ${c.designation}`} fill sizes="110px" className="object-cover object-top" />
+                  </div>
+                  <div className="min-w-0">
+                    <h3 className="m-0 font-display font-medium text-[clamp(17px,1.5vw,20px)] leading-[1.2] tracking-[-0.015em]">{c.name}</h3>
+                    <p className="m-0 mt-1.5 text-[13.5px] text-ink/60">{c.designation}</p>
+                    {c.practice && <p className="m-0 mt-0.5 text-[13.5px] text-ink/45">{c.practice}</p>}
+                  </div>
+                </div>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
+      </section>
+
+      <section className="bg-paper text-ink border-t border-ink/10">
         <Reveal className={`${wrap} py-[clamp(56px,8vw,96px)] grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] gap-8 items-center`}>
           <p className="m-0 font-display font-medium text-[clamp(24px,3vw,38px)] leading-[1.15] tracking-[-0.03em] max-w-[820px]">
             Have a matter before the courts of Pakistan? Send a short summary and the chambers will respond.
