@@ -352,6 +352,7 @@ export type GalleryEvent = {
   when: string; // display date
   role: string;
   summary: string;
+  cover?: number; // photo used for the link preview (default: the first)
   photos: GalleryPhoto[];
 };
 
@@ -366,6 +367,7 @@ export const galleryEvents: GalleryEvent[] = [
     date: "2026-12-12",
     when: "December 2026",
     role: "Attended",
+    cover: 1,
     summary:
       "Ghulam Shabbir Babar attended Pakistan International Disputes Week 2026 (PIDW26), held under the theme \"Islamabad as Seat\" and bringing together judges, arbitrators, in-house counsel and international practitioners on arbitration, mediation and the prevention of disputes.",
     photos: [

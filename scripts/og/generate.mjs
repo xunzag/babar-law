@@ -33,7 +33,7 @@ const cards = [
   { key: "cookies", eyebrow: "Legal", title: "Cookie policy" },
   { key: "terms", eyebrow: "Legal", title: "Terms of use & disclaimer" },
   ...practicePages.map((p) => ({ key: `practice-areas--${p.slug}`, eyebrow: "Practice area", title: p.title, image: p.hero, pos: p.heroPos })),
-  ...galleryEvents.map((e) => ({ key: `gallery--${e.slug}`, eyebrow: `Gallery · ${e.when}`, title: e.title, sub: e.place, image: e.photos[0].src, pos: "center 40%" })),
+  ...galleryEvents.map((e) => ({ key: `gallery--${e.slug}`, eyebrow: `Gallery · ${e.when}`, title: e.title, sub: e.place, image: e.photos[e.cover ?? 0].src, pos: "center 30%" })),
   ...articles.map((a) => ({ key: `insights--${a.slug}`, eyebrow: `Insights · ${a.category}`, title: a.title, sub: `By Ghulam Shabbir Babar · ${a.readMinutes} min read`, image: a.image, pos: a.imagePos })),
 ];
 
