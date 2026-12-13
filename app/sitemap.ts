@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/site";
-import { nav } from "@/lib/content";
+import { galleryEvents, nav } from "@/lib/content";
 import { practicePages } from "@/lib/practice";
 import { articles } from "@/lib/insights";
 
@@ -43,5 +43,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "yearly" as const,
     priority: 0.7,
   }));
-  return [...pages, ...practice, ...posts, ...legal];
+  const events = galleryEvents.map((e) => ({
+    url: `${siteUrl}/gallery/${e.slug}`,
+    lastModified: new Date(e.date),
+    changeFrequency: "yearly" as const,
+    priority: 0.5,
+  }));
+  return [...pages, ...practice, ...posts, ...events, ...legal];
 }

@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const { practicePages } = await import(path.join(root, "lib/practice.ts"));
 const { articles } = await import(path.join(root, "lib/insights.ts"));
+const { galleryEvents } = await import(path.join(root, "lib/content.ts"));
 
 /** @type {{ key: string; eyebrow: string; title: string; sub?: string; image?: string; pos?: string }[]} */
 const cards = [
@@ -32,6 +33,7 @@ const cards = [
   { key: "cookies", eyebrow: "Legal", title: "Cookie policy" },
   { key: "terms", eyebrow: "Legal", title: "Terms of use & disclaimer" },
   ...practicePages.map((p) => ({ key: `practice-areas--${p.slug}`, eyebrow: "Practice area", title: p.title, image: p.hero, pos: p.heroPos })),
+  ...galleryEvents.map((e) => ({ key: `gallery--${e.slug}`, eyebrow: `Gallery · ${e.when}`, title: e.title, sub: e.place, image: e.photos[0].src, pos: "center 40%" })),
   ...articles.map((a) => ({ key: `insights--${a.slug}`, eyebrow: `Insights · ${a.category}`, title: a.title, sub: `By Ghulam Shabbir Babar · ${a.readMinutes} min read`, image: a.image, pos: a.imagePos })),
 ];
 
