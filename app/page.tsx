@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Destinations from "@/components/Destinations";
+import TurkeySpotlight from "@/components/TurkeySpotlight";
 import { ReviewSection } from "@/components/ReviewInvite";
 import Reveal from "@/components/Reveal";
 import ImageGrid from "@/components/ImageGrid";
@@ -129,6 +130,7 @@ export default function HomePage() {
 
       {/* Destinations */}
       <Destinations tone="light" />
+      <TurkeySpotlight />
 
       {/* Principal */}
       <section className="bg-ink-2 border-y border-cream/8">

@@ -3,7 +3,7 @@ export const firm = {
   principal: "Ghulam Shabbir Babar",
   tagline: "Advocates & International Consultants",
   email: "ghulam.babar123@gmail.com",
-  whatsapp: "https://wa.me/923002723976?text=Hello%20Mr.%20Babar%2C%20I%20would%20like%20to%20request%20a%20consultation.",
+  whatsapp: "https://wa.me/923002723976?text=Hello%2C%20I%20would%20like%20to%20book%20a%20paid%20consultation%20with%20Mr.%20Babar.",
   websites: ["www.babarlawassociates.com", "www.lawofficesofmanuelbquintal.com"],
   // Google Business Profile: write-a-review link and the public listing.
   review: "https://g.page/r/CQjz51Ka2WEwECE/review",
@@ -23,7 +23,8 @@ export const nav = [
   { href: "/gallery", label: "Gallery" },
   { href: "/insights", label: "Insights" },
   { href: "/faq", label: "FAQ" },
-  { href: "/contact", label: "Consultation" },
+  { href: "/book", label: "Book a consultation" },
+  { href: "/contact", label: "Contact" },
 ];
 
 // Grouped primary navigation for the header — keeps the top bar to a
@@ -181,6 +182,7 @@ export const memberships = [
 ];
 
 export const experience = [
+  { period: "Dec 2026 to Present", place: "Thessaloniki, Greece", role: "Cooperation Agreement", org: "Elysian Real Estate", note: "Private cooperation agreement with Elysian Real Estate, Evosmos, Thessaloniki, on referrals of clients for property purchases, sales and rentals in Greece." },
   { period: "Dec 2026 to Present", place: "Athens, Greece", role: "Cooperation", org: "OSEOS S.A. (OSEOS Developments)", note: "Cooperation with OSEOS S.A., an Athens-based property developer, on Greek residential developments for investors, including Greece Golden Visa clients: meetings with the company, visits to its developments and future cooperation between the two firms." },
   { period: "Nov 2026 to Present", place: "Hong Kong / Port Vila, Vanuatu · Remote", role: "Cooperation Agreement", org: "A Plus Capital Ltd (A+ Capital)", note: "Cooperation Agreement with A+ Capital in international immigration services: citizenship and residency by investment programmes, including Vanuatu and São Tomé and Príncipe." },
   { period: "Nov 2026 to Present", place: "Athens, Greece", role: "Cooperation Agreement", org: "Hellenic Investment Fund (HIF)", note: "Cooperation with Hellenic Investment Fund Co IKE (HIF), Athens, a real estate development and construction company with over 73 apartment buildings completed across Athens, on property investment in Greece, including for Greece Golden Visa clients." },
@@ -212,6 +214,7 @@ export const partners = [
   { country: "Portugal / EU", name: "Visa Doro", role: "Cooperation agreement · Accredited STP Agent to Portugal & the EU", note: "Cooperation with Mr. José Mineiro, CEO of Visa Doro, on business- and property-based Golden Visa investment routes into Portugal.", logo: "/assets/visa-doro-logo.png", url: "https://www.visadoro.com/" },
   { country: "Greece", name: "CHRO'NI & Associates Law Firm", role: "Memorandum of Understanding", note: "MoU with Ms. Anastasia Chorni, Founder & Chief Lawyer of CHRO'NI & Associates Law Firm, to work together on the Greece Golden Visa programme.", logo: "/assets/chroni-logo.png", url: "https://chronilaw.com/" },
   { country: "Greece", name: "Hellenic Investment Fund (HIF)", role: "Cooperation agreement · since Nov 2026", note: "Cooperation with Hellenic Investment Fund Co IKE (HIF), Athens: a real estate development and construction company that has built over 73 apartment buildings across Athens and offers apartments, homes and villas to investors. The firm works with HIF as a B2B partner on property investment in Greece, including for Greece Golden Visa clients.", logo: "/assets/hif-logo.png", url: "https://www.hifgr.com/" },
+  { country: "Greece", name: "Elysian Real Estate", role: "Cooperation agreement · since Dec 2026", note: "Private cooperation agreement with Elysian Real Estate, a real estate brokerage in Evosmos, Thessaloniki, on client referrals for property purchases, sales and rentals in northern Greece, including for Greece Golden Visa clients.", logo: undefined, url: undefined },
   { country: "Greece", name: "OSEOS S.A. (OSEOS Developments)", role: "Cooperation · since Dec 2026", note: "Cooperation with OSEOS S.A., Akadimias 32, Athens: a property developer that builds residences in Athens and selected Greek locations, from Central Athens and Piraeus to Glyfada and Corinthia, and coordinates each purchase from site review to handover. The firm works with OSEOS on property investment in Greece, including for Greece Golden Visa clients.", logo: "/assets/oseos-logo.png", url: "https://oseosgroup.com/" },
   { country: "Hong Kong / Vanuatu", name: "A Plus Capital Ltd (A+ Capital)", role: "Cooperation agreement · International immigration services", note: "Cooperation with A Plus Capital, an investment migration consultancy headquartered in Hong Kong with an office in Port Vila, Vanuatu, on citizenship and residency by investment. A Plus Capital is a licensed Marketing Agent of the São Tomé and Príncipe Citizenship by Investment Program (licence STP-2026-120), and its affiliate A+ South Pacific Citizenship Limited is an approved agent of the Vanuatu Development Support Program.", logo: "/assets/aplus-capital-logo.png", url: "https://a.plus/" },
   { country: "Cyprus", name: "Singularis Investment Ltd", role: "Consultant · since Feb 2018", note: "Agreement to promote all development projects of Singularis Investments in Larnaca, a Cyprus Government approved project for permanent residency applications.", logo: "/assets/singularis-logo.webp", url: undefined },
@@ -262,7 +265,7 @@ export const faqs = [
   { q: "Can you assist clients who live in the US or UK?", a: "Yes. A large part of the practice is conducted remotely for clients abroad, with documents exchanged electronically and consultations held by video call across time zones." },
   { q: "What is the Golden Visa / residency by investment work?", a: "The firm advises on property-based investment routes, including the Greek Golden Visa programme through PassBeyond and Cyprus permanent residency through approved developments in Larnaca, and citizenship by investment programmes through A+ Capital." },
   { q: "Do you act for banks and companies?", a: "Yes. Babar Law Associates is enlisted on the UBL legal panel and advises on banking law, consumer law, corporate and commercial matters, including drafting of agreements, contracts, mergers, acquisitions and privatisation." },
-  { q: "How do consultations work?", a: "Send a short summary of your matter through the contact page or by email. You will receive an initial assessment and, where the firm can act, a scope of work and fee basis before any engagement begins." },
+  { q: "How do consultations work, and what do they cost?", a: "Consultations are paid and held with Mr. Babar personally: 30 minutes for PKR 5,000 in Pakistan or USD 50 from abroad, in Karachi, by video or by phone. Choose a time on the booking page, pay by bank transfer and upload the receipt; your time is confirmed once payment is received. Where the firm can then act for you, you receive a scope of work and fee before any engagement begins." },
   { q: "Does the firm take academic and research work?", a: "Ghulam Shabbir Babar serves as Visiting Professor and LLM thesis supervisor at several universities and is available for guest lectures, curriculum advice and supervision through the EMLE network." },
 ];
 

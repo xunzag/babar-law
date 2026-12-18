@@ -7,6 +7,7 @@ import { articles } from "@/lib/insights";
 const priority: Record<string, number> = {
   "/": 1,
   "/contact": 0.9,
+  "/book": 0.9,
   "/practice-areas": 0.8,
   "/cases": 0.7,
   "/about": 0.7,
