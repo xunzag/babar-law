@@ -372,11 +372,17 @@ export const galleryEvents: GalleryEvent[] = [
     role: "Attended",
     cover: 1,
     summary:
-      "Ghulam Shabbir Babar attended Pakistan International Disputes Week 2026 (PIDW26), held under the theme \"Islamabad as Seat\" and bringing together judges, arbitrators, in-house counsel and international practitioners on arbitration, mediation and the prevention of disputes.",
+      "Ghulam Shabbir Babar attended Pakistan International Disputes Week 2026 (PIDW26), held under the theme \"Islamabad as Seat\": two days bringing together judges, arbitrators, in-house counsel and international practitioners on arbitration, mediation and the prevention of disputes, closing with the Chair's address on Islamabad as a seat of arbitration.",
     photos: [
       { src: ev("pidw-2026", 1), w: 1280, h: 963, alt: "Ghulam Shabbir Babar with fellow delegates at Pakistan International Disputes Week 2026, Islamabad" },
       { src: ev("pidw-2026", 2), w: 960, h: 1280, alt: "Ghulam Shabbir Babar on the PIDW26 stage, Islamabad Marriott Hotel" },
       { src: ev("pidw-2026", 3), w: 1280, h: 960, alt: "Ghulam Shabbir Babar in the audience at Pakistan International Disputes Week 2026" },
+      { src: ev("pidw-2026", 4), w: 1600, h: 1200, alt: "Ghulam Shabbir Babar with delegates at the PIDW26 closing ceremony, Islamabad" },
+      { src: ev("pidw-2026", 5), w: 1600, h: 1200, alt: "Ghulam Shabbir Babar with fellow delegates before the Chair's closing address at PIDW26" },
+      { src: ev("pidw-2026", 6), w: 1600, h: 1200, alt: "Ghulam Shabbir Babar with international delegates at Pakistan International Disputes Week 2026" },
+      { src: ev("pidw-2026", 7), w: 1600, h: 1200, alt: "Ghulam Shabbir Babar with practitioners in the PIDW26 hall, Islamabad Marriott Hotel" },
+      { src: ev("pidw-2026", 8), w: 1600, h: 1200, alt: "Ghulam Shabbir Babar at the Imarat Downtown stand, PIDW26" },
+      { src: ev("pidw-2026", 9), w: 1200, h: 1600, alt: "Ghulam Shabbir Babar at the Imarat x Monal stand, PIDW26" },
     ],
   },
 ];
