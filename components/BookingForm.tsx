@@ -14,7 +14,8 @@ const labelCls = "block text-gold text-[11.5px] tracking-[0.2em] uppercase mb-2.
 
 const matterOptions = matterTypes.map((m) => ({ id: m.label, label: m.label }));
 const modeOptions = booking.modes.map((m) => ({ id: m.id, label: m.label }));
-// EmailJS free accounts accept attachments of about 50 KB.
+// The screenshot stays in the browser (shown as a preview); the email carries
+// the text read from it and the check results. Kept small for the preview.
 const MAX_ATTACHMENT_CHARS = 64_000;
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -32,7 +33,7 @@ function StepHead({ n, title, note }: { n: number; title: string; note?: string 
   );
 }
 
-/** Shrinks a screenshot to a JPEG small enough to attach to the booking email. */
+/** Shrinks a screenshot to a small JPEG for the on-page preview. */
 async function compress(file: File): Promise<string> {
   const bitmap = await createImageBitmap(file);
   const canvas = document.createElement("canvas");
@@ -203,7 +204,6 @@ export default function BookingForm() {
           checks: receipt.checks.map((c) => `${c.ok === null ? "?" : c.ok ? "✓" : "✗"} ${c.label}: ${c.detail}`).join("\n"),
           receipt_text: receipt.text.trim().slice(0, 1200) || "(no text could be read)",
           receipt_hash: receipt.hash,
-          receipt_image: receipt.dataUrl,
           confirm_whatsapp: `https://wa.me/${waNumber(phone, overseas)}?text=${encodeURIComponent(confirmText)}`,
           confirm_email: `mailto:${email}?subject=${encodeURIComponent("Consultation confirmed · Babar Law Associates")}&body=${encodeURIComponent(confirmText)}`,
           calendar_link: `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`Consultation: ${name}`)}&dates=${gcalStamp(slot.start)}/${gcalStamp(end)}&details=${encodeURIComponent(`${modeLabel}\n${matter}\n${phone} · ${email}\nRef ${code}`)}`,
