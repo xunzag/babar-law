@@ -44,7 +44,7 @@ export const destinations = [
     country: "Turkey",
     image: "/assets/destinations/turkey.jpg",
     alt: "The Istanbul skyline and the Bosphorus at sunset",
-    routes: ["Citizenship by investment (property)", "Residence permits", "Business and investor visas"],
+    routes: ["Citizenship by investment, from USD 400,000", "Residence permits", "Business and investor routes"],
     note: "With a partner company in Turkey",
   },
 ] as const;

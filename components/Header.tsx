@@ -147,7 +147,7 @@ export default function Header() {
             </nav>
 
             <Link
-              href="/contact"
+              href="/book"
               className="group/cta relative overflow-hidden border border-gold/60 text-gold-light hover:text-ink py-3 px-5 text-[13px] font-medium whitespace-nowrap transition-colors duration-500"
             >
               <span className="absolute inset-0 bg-gold translate-y-full transition-transform duration-500 ease-out-expo group-hover/cta:translate-y-0" />
@@ -213,7 +213,7 @@ export default function Header() {
                 transition={{ delay: 0.7 }}
                 className="mt-auto pt-10 grid gap-3"
               >
-                <Link href="/contact" className="bg-gold text-ink py-4 px-6 text-center text-sm font-medium">
+                <Link href="/book" className="bg-gold text-ink py-4 px-6 text-center text-sm font-medium">
                   Book a consultation
                 </Link>
                 <div className="grid grid-cols-2 gap-3">

@@ -7,6 +7,8 @@ import { callLines, offices, firm } from "@/lib/content";
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd, pageMeta } from "@/lib/site";
+import Link from "next/link";
+import { booking } from "@/lib/booking";
 import { ReviewStrip } from "@/components/ReviewInvite";
 
 export const metadata: Metadata = pageMeta({
@@ -22,12 +24,35 @@ export default function ContactPage() {
       <JsonLd data={breadcrumbLd([{ name: "Consultation", path: "/contact" }])} />
       <ContactHero />
 
-      {/* Primary: the enquiry form */}
+      {/* Paid consultations come first: advice is given in a booked consultation */}
+      <section className="max-w-[1400px] mx-auto px-[clamp(16px,4vw,40px)] pt-[clamp(50px,8vw,84px)]">
+        <Reveal>
+          <Link
+            href="/book"
+            className="group grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] gap-6 items-center bg-gold text-ink p-[clamp(26px,4vw,44px)] transition-transform duration-500 hover:-translate-y-1"
+          >
+            <div>
+              <div className="text-[12px] font-semibold tracking-[0.22em] uppercase mb-3 text-ink/70">Paid consultation · {booking.minutes} minutes</div>
+              <div className="font-display font-medium text-[clamp(26px,3.4vw,40px)] leading-[1.08] tracking-[-0.03em]">
+                Book a consultation with Mr. Babar
+              </div>
+              <p className="m-0 mt-3 text-ink/75 text-[15.5px] max-w-[640px]">
+                PKR {booking.feePKR.toLocaleString("en-US")} in Pakistan · USD {booking.feeUSD} from abroad · in Karachi, by video or by phone. Choose a time and pay by bank transfer.
+              </p>
+            </div>
+            <span className="justify-self-start md:justify-self-end bg-ink text-cream px-6 py-4 text-[14px] font-medium inline-flex items-center gap-3">
+              Choose a time <span className="transition-transform duration-500 group-hover:translate-x-1">→</span>
+            </span>
+          </Link>
+        </Reveal>
+      </section>
+
+      {/* The enquiry form: general questions */}
       <section className="max-w-[1400px] mx-auto px-[clamp(16px,4vw,40px)] py-[clamp(50px,8vw,84px)]">
         <Reveal className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] gap-[clamp(36px,6vw,72px)] items-start">
           <div className="lg:sticky lg:top-28">
             <div className="eyebrow mb-4">
-              Detailed enquiry
+              General enquiry
             </div>
             <h2 className="font-display font-medium text-[clamp(28px,3.6vw,38px)] mb-5 text-white leading-[1.2]">
               Send a query
@@ -39,7 +64,7 @@ export default function ContactPage() {
             <div className="grid gap-5">
               {[
                 ["Confidential", "Reviewed personally by Mr. Babar, never outsourced."],
-                ["No obligation", "An initial assessment before any engagement begins."],
+                ["Advice by consultation", "Legal advice is given in a booked, paid consultation."],
                 ["Fast response", "Replies within one business day, worldwide."],
               ].map(([title, body]) => (
                 <div key={title} className="border-l border-gold/40 pl-5">
@@ -63,10 +88,10 @@ export default function ContactPage() {
         <div className="max-w-[1400px] mx-auto px-[clamp(16px,4vw,40px)] py-[clamp(50px,8vw,80px)]">
           <Reveal className="mb-9">
             <div className="eyebrow mb-3">
-              Or reach him directly
+              Office lines
             </div>
             <h2 className="font-display font-medium text-[clamp(24px,3.2vw,32px)] text-white">
-              No forms, no intermediaries
+              For booked clients and urgent court matters
             </h2>
           </Reveal>
 

@@ -43,7 +43,7 @@ export default function Footer() {
             </p>
           </div>
           <div className="flex flex-wrap gap-3 shrink-0">
-            <ArrowLink href="/contact">Book a consultation</ArrowLink>
+            <ArrowLink href="/book">Book a consultation</ArrowLink>
             <ArrowLink href={firm.whatsapp} external variant="outline">
               WhatsApp
             </ArrowLink>

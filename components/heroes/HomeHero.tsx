@@ -62,7 +62,7 @@ export default function HomeHero() {
               Pakistan, the United States, the United Kingdom and the European Union since 2004.
             </p>
             <div className="flex gap-3 flex-wrap">
-              <ArrowLink href="/contact">Book a consultation</ArrowLink>
+              <ArrowLink href="/book">Book a consultation</ArrowLink>
               <ArrowLink href="/practice-areas" variant="outline">
                 Practice areas
               </ArrowLink>

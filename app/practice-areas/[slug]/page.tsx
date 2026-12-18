@@ -13,6 +13,7 @@ import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import EngagementSteps from "@/components/EngagementSteps";
 import FaqAccordion from "@/components/FaqAccordion";
 import Destinations from "@/components/Destinations";
+import TurkeySpotlight from "@/components/TurkeySpotlight";
 import { articles } from "@/lib/insights";
 import JsonLd from "@/components/JsonLd";
 import { practiceBySlug, practicePages } from "@/lib/practice";
@@ -212,6 +213,7 @@ export default async function PracticePage({ params }: PageProps<"/practice-area
       </section>
 
       {p.slug === "immigration-visas" && <Destinations tone="light" linkToPractice={false} />}
+      {(p.slug === "immigration-visas" || p.slug === "residency-by-investment") && <TurkeySpotlight />}
 
       {/* Guides from the insights section on this practice area */}
       {guides.length > 0 && (
