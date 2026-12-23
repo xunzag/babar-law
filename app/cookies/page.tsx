@@ -15,6 +15,13 @@ const rows = [
     duration: "180 days",
   },
   {
+    name: "bla-seen-turkey-2026 (local storage)",
+    who: "Babar Law Associates",
+    purpose: "Remembers that you have seen our announcement about Turkey, so it is shown only once. It stays in your browser and is not sent to us.",
+    type: "Strictly necessary",
+    duration: "Until you clear it",
+  },
+  {
     name: "Google cookies (e.g. NID)",
     who: "Google",
     purpose: "Set by Google Maps when you choose to load the office map on the contact page.",

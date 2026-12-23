@@ -239,3 +239,61 @@ html.lenis.lenis-smooth iframe {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* First-visit announcement (TurkeyAnnouncement): the panel rises, the
+   photograph settles and the gold arch draws itself once. */
+@keyframes announceUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+@keyframes announceVeil {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes announceDraw {
+  from {
+    clip-path: inset(100% -4px 0 -4px);
+  }
+  to {
+    clip-path: inset(-4px -4px 0 -4px);
+  }
+}
+.announce[open] {
+  animation: announceUp 0.6s var(--ease-out-expo) both;
+}
+.announce::backdrop {
+  background: rgba(7, 9, 13, 0.78);
+  animation: announceVeil 0.4s ease-out both;
+}
+.announce[open] .announce-in {
+  animation: announceUp 0.7s var(--ease-out-expo) both;
+}
+.announce[open] .announce-photo {
+  animation: heroSettle 2.4s var(--ease-out-expo) both;
+}
+.announce[open] .announce-arch {
+  animation: announceDraw 1.8s 0.25s var(--ease-out-expo) both;
+}
+.announce[data-closing],
+.announce[data-closing]::backdrop {
+  opacity: 0;
+  transition: opacity 0.25s ease-in;
+}
+.announce[data-closing] {
+  transform: translateY(12px);
+  animation: none;
+  transition:
+    opacity 0.25s ease-in,
+    transform 0.25s ease-in;
+}
+@media (prefers-reduced-motion: reduce) {
+  .announce,
+  .announce::backdrop,
+  .announce * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

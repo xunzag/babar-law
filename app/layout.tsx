@@ -9,6 +9,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import CookieBanner from "@/components/CookieBanner";
+import TurkeyAnnouncement from "@/components/TurkeyAnnouncement";
 import Analytics from "@/components/Analytics";
 import ScrollProgress from "@/components/ScrollProgress";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -146,6 +147,7 @@ export default function RootLayout({
         <Footer />
         <WhatsAppButton />
         <CookieBanner />
+        <TurkeyAnnouncement />
         <Analytics />
       </body>
     </html>

@@ -38,7 +38,7 @@ const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "
 const cards = [
   { key: "home", layout: "home", eyebrow: "Advocates & International Legal Consultants", title: "Litigation in Pakistan. Counsel across borders.", sub: "Karachi · New York · since 2004", image: "/assets/hero/supreme-court.jpg", pos: "center 45%" },
   { key: "about", layout: "portrait", eyebrow: "The Principal", title: "Ghulam Shabbir Babar", sub: "Attorney at Law, LLM (Europe) · M.A (US) · LLB (HU) · ADR, Mediator and Conciliator", image: PRINCIPAL, pos: "center 18%" },
-  { key: "book", layout: "portrait", eyebrow: "Paid consultation · 30 minutes", title: "Book a consultation with Mr. Babar.", sub: "PKR 5,000 in Pakistan · USD 50 from abroad · In Karachi, by video or by phone", image: PRINCIPAL, pos: "center 18%" },
+  { key: "book", layout: "portrait", eyebrow: "Paid consultation · 30 minutes", title: "Book a consultation with Mr. Babar.", sub: "PKR 15,000 in Pakistan · USD 50 from abroad · In Karachi, by video or by phone", image: PRINCIPAL, pos: "center 18%" },
   { key: "contact", layout: "portrait", eyebrow: "Consultations", title: "Book a consultation in Karachi or online.", sub: "Every enquiry reviewed by Mr. Babar personally", image: PRINCIPAL, pos: "center 18%" },
   { key: "associates", layout: "framed", eyebrow: "The chambers", title: "Our lawyers.", sub: "Partners, Advocates of the High Court and advocates, Karachi", image: "/assets/gallery/photo-25.jpg", pos: "center 30%", cta: "Meet the chambers" },
   { key: "cases", layout: "cover", eyebrow: "Case portfolio", title: "A record before the High Court of Sindh.", image: "/assets/hero/gavel.jpg", pos: "center", cta: "View the cases" },

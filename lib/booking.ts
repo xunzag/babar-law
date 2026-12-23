@@ -2,7 +2,7 @@
 // The booking page (/book) and the receipt checks read everything from here.
 
 export const booking = {
-  feePKR: 5000,
+  feePKR: 15000,
   feeUSD: 50,
   minutes: 30,
   // Pakistan time. Days are 1 (Monday) to 5 (Friday).

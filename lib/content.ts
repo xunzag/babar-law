@@ -182,6 +182,7 @@ export const memberships = [
 ];
 
 export const experience = [
+  { period: "Dec 2026 to Present", place: "Istanbul, Turkey", role: "Partnership", org: "Viya Law Firm · Viya Legal", note: "Partnership with the Istanbul law firm founded by İsrafil Kahraman, on Turkish citizenship by investment, residence, company formation and property purchases." },
   { period: "Dec 2026 to Present", place: "Thessaloniki, Greece", role: "Cooperation Agreement", org: "Elysian Real Estate", note: "Private cooperation agreement with Elysian Real Estate, Evosmos, Thessaloniki, on referrals of clients for property purchases, sales and rentals in Greece." },
   { period: "Dec 2026 to Present", place: "Athens, Greece", role: "Cooperation", org: "OSEOS S.A. (OSEOS Developments)", note: "Cooperation with OSEOS S.A., an Athens-based property developer, on Greek residential developments for investors, including Greece Golden Visa clients: meetings with the company, visits to its developments and future cooperation between the two firms." },
   { period: "Nov 2026 to Present", place: "Hong Kong / Port Vila, Vanuatu · Remote", role: "Cooperation Agreement", org: "A Plus Capital Ltd (A+ Capital)", note: "Cooperation Agreement with A+ Capital in international immigration services: citizenship and residency by investment programmes, including Vanuatu and São Tomé and Príncipe." },
@@ -209,6 +210,8 @@ export const experience = [
 export const partners = [
   { country: "United States", name: "Law Offices of Manuel B. Quintal, P.C.", role: "Attorney at Law · since Aug 2024", note: "291 Broadway, Suite 1501, New York, NY 10007. Joint representation on United States immigration matters.", logo: "/assets/quintal-logo.webp", url: "https://www.lawofficesofmanuelbquintal.com" },
   { country: "Pakistan", name: "UBL (United Bank Limited)", role: "Legal Counsel · since Apr 2026", note: "Enlisted in the UBL Legal Panel Team, providing banking and consumer law services from Karachi.", logo: "/assets/ubl-logo.png", url: "http://www.ubldigital.com/" },
+  { country: "Turkey", name: "Viya Hukuk International Law Office", role: "Partnership · since Dec 2026", note: "Istanbul law office led by İsrafil Kahraman, in practice since 1996, with particular experience in commercial and real estate law. The firms work together for clients investing and settling in Turkey.", logo: "/assets/viya-hukuk-logo.png", url: "https://israfilkahraman.av.tr/" },
+  { country: "Turkey", name: "Viya Legal", role: "Partnership · Citizenship, residence and real estate", note: "The citizenship and property practice of the Viya firm in Ümraniye, Istanbul: Turkish citizenship by investment, residence, company establishment and real estate purchases, handled together with Babar Law Associates for clients from Pakistan and abroad.", logo: "/assets/viya-legal-logo.png", url: "https://www.viyalegal.com/" },
   { country: "Greece", name: "PassBeyond", role: "Relationship Manager · since Mar 2026", note: "Officially cooperating as Relationship Manager with one of the largest immigration companies, PassBeyond (Athens, Greece), on Golden Visa programmes in Cyprus and across Europe.", logo: "/assets/passbeyond-logo.jpg", url: "https://passbeyond.com/" },
   { country: "Greece", name: "Epirus Assets Real Estate Investment", role: "Cooperation agreement · Golden Visa programme", note: "Cooperation with Ms. Olga of Epirus Assets Real Estate Investment, Athens, Greece, on the Greece Golden Visa programme.", logo: "/assets/epirus-assets-logo.png", url: "https://epirusassets.com/" },
   { country: "Portugal / EU", name: "Visa Doro", role: "Cooperation agreement · Accredited STP Agent to Portugal & the EU", note: "Cooperation with Mr. José Mineiro, CEO of Visa Doro, on business- and property-based Golden Visa investment routes into Portugal.", logo: "/assets/visa-doro-logo.png", url: "https://www.visadoro.com/" },
@@ -223,6 +226,13 @@ export const partners = [
   { country: "United Arab Emirates", name: "Premier Consultancy", role: "Cooperation agreement", note: "Cooperation with Premier Consultancy, a Dubai-based luxury and lifestyle consultancy, supporting client referrals and engagements in the UAE.", logo: "/assets/premier-consultancy-logo.webp", url: "https://premierconsultancy.com" },
   { country: "Canada", name: "Zamin Talpur, Barrister, Solicitor and Notary Public", role: "Cooperation agreement", note: "Cooperation with Mr. Zamin Talpur, Barrister, Solicitor and Notary Public, based in Mississauga, Canada.", logo: undefined, url: "https://www.zamintalpur.ca" },
 ];
+
+// The Istanbul partners, with light logos for dark backgrounds: shown in the
+// Turkey section and the first-visit announcement.
+export const turkeyPartners = [
+  { name: "Viya Hukuk International Law Office", line: "İsrafil Kahraman · in practice since 1996", logo: "/assets/viya-hukuk-logo-light.png", w: 415, h: 85, url: "https://israfilkahraman.av.tr/" },
+  { name: "Viya Legal", line: "Citizenship, residence and real estate", logo: "/assets/viya-legal-logo-light.png", w: 254, h: 60, url: "https://www.viyalegal.com/" },
+] as const;
 
 // Partners with a logo, used for the homepage trust strip and cooperation grid.
 export const cooperationLogos = partners.filter(
@@ -265,7 +275,7 @@ export const faqs = [
   { q: "Can you assist clients who live in the US or UK?", a: "Yes. A large part of the practice is conducted remotely for clients abroad, with documents exchanged electronically and consultations held by video call across time zones." },
   { q: "What is the Golden Visa / residency by investment work?", a: "The firm advises on property-based investment routes, including the Greek Golden Visa programme through PassBeyond and Cyprus permanent residency through approved developments in Larnaca, and citizenship by investment programmes through A+ Capital." },
   { q: "Do you act for banks and companies?", a: "Yes. Babar Law Associates is enlisted on the UBL legal panel and advises on banking law, consumer law, corporate and commercial matters, including drafting of agreements, contracts, mergers, acquisitions and privatisation." },
-  { q: "How do consultations work, and what do they cost?", a: "Consultations are paid and held with Mr. Babar personally: 30 minutes for PKR 5,000 in Pakistan or USD 50 from abroad, in Karachi, by video or by phone. Choose a time on the booking page, pay by bank transfer and upload the receipt; your time is confirmed once payment is received. Where the firm can then act for you, you receive a scope of work and fee before any engagement begins." },
+  { q: "How do consultations work, and what do they cost?", a: "Consultations are paid and held with Mr. Babar personally: 30 minutes for PKR 15,000 in Pakistan or USD 50 from abroad, in Karachi, by video or by phone. Choose a time on the booking page, pay by bank transfer and upload the receipt; your time is confirmed once payment is received. Where the firm can then act for you, you receive a scope of work and fee before any engagement begins." },
   { q: "Does the firm take academic and research work?", a: "Ghulam Shabbir Babar serves as Visiting Professor and LLM thesis supervisor at several universities and is available for guest lectures, curriculum advice and supervision through the EMLE network." },
 ];
 

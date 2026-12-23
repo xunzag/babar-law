@@ -329,8 +329,8 @@ title="A record before the High Court of Sindh."
             />
             <Reveal delay={0.1}>
               <p className="text-cream/55 text-[16px] leading-[1.8] max-w-[420px] mb-10">
-                Standing arrangements with firms, developers, banks and universities in the United States, Cyprus,
-                Greece, Portugal, the Netherlands and Pakistan.
+                Standing arrangements with firms, developers, banks and universities in the United States, Turkey,
+                Cyprus, Greece, Portugal, the Netherlands and Pakistan.
               </p>
               <ArrowLink href="/international" variant="outline">
                 All partnerships
