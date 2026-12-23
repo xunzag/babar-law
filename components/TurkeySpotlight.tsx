@@ -2,9 +2,10 @@ import Image from "next/image";
 import ArrowLink from "@/components/ArrowLink";
 import Reveal from "@/components/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
+import { turkeyPartners } from "@/lib/content";
 
-// Destination spotlight for Turkey, where the firm works with a partner
-// company. Routes are described generally; thresholds change, so the
+// Destination spotlight for Turkey, where the firm works with the Viya
+// law firm in Istanbul. Routes are described generally; thresholds change, so the
 // figures are confirmed in consultation.
 const routes = [
   {
@@ -17,13 +18,13 @@ const routes = [
   },
   {
     title: "Business and investment",
-    body: "Company formation, business and work routes, and property purchases handled with our partner company in Turkey.",
+    body: "Company formation, business and work routes, and property purchases handled with Viya in Istanbul.",
   },
 ];
 
 export default function TurkeySpotlight() {
   return (
-    <section className="relative overflow-hidden bg-ink">
+    <section id="turkey" className="relative overflow-hidden bg-ink scroll-mt-20">
       <div className="absolute inset-0">
         <Image src="/assets/destinations/turkey.jpg" alt="" fill sizes="100vw" className="object-cover object-[center_40%] opacity-35" />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,12,18,0.97)_0%,rgba(10,12,18,0.85)_50%,rgba(10,12,18,0.55)_100%)]" />
@@ -37,7 +38,7 @@ export default function TurkeySpotlight() {
           </h2>
           <p className="m-0 mt-7 text-cream/70 text-[17px] leading-[1.8] max-w-[520px]">
             A short flight from Pakistan and one of the most direct routes to a second citizenship. Babar Law Associates
-            advises on Turkish residence, citizenship and property investment with a partner company in Turkey, from the
+            advises on Turkish residence, citizenship and property investment together with the Viya law firm in Istanbul, from the
             first consultation to the title deed.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
@@ -47,6 +48,16 @@ export default function TurkeySpotlight() {
             <ArrowLink href="/practice-areas/residency-by-investment" variant="outline">
               Residency by investment
             </ArrowLink>
+          </div>
+          <div className="mt-11 pt-7 border-t border-cream/12 max-w-[520px]">
+            <div className="text-[12.5px] text-cream/50 mb-5">Our partners in Istanbul</div>
+            <div className="flex flex-wrap items-center gap-x-10 gap-y-6">
+              {turkeyPartners.map((p) => (
+                <a key={p.name} href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.name} (opens in a new tab)`} className="opacity-80 hover:opacity-100 transition-opacity">
+                  <Image src={p.logo} alt={p.name} width={p.w} height={p.h} className="h-auto w-[176px]" />
+                </a>
+              ))}
+            </div>
           </div>
         </Reveal>
         <Stagger className="grid gap-3" stagger={0.08}>
